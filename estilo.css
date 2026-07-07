@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#dfe6e9;
+}
+
+.contenedor{
+
+    width:1200px;
+    margin:30px auto;
+    display:flex;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.izquierda{
+
+    width:32%;
+    background:#083b73;
+    color:white;
+    padding:35px;
+
+}
+
+.derecha{
+
+    width:68%;
+    background:white;
+    padding:40px;
+
+}
+
+.foto{
+
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:auto;
+    border:6px solid white;
+
+}
+
+h1{
+
+    font-size:48px;
+
+}
+
+span{
+
+    color:#1565c0;
+
+}
+
+h3{
+
+    color:gray;
+    margin-bottom:30px;
+
+}
+
+section{
+
+    margin-top:30px;
+    background:#f7f9fb;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 10px rgba(0,0,0,.08);
+
+}
+
+section h2{
+
+    color:#0b4da2;
+    margin-bottom:15px;
+
+}
+
+ul{
+
+    margin-left:20px;
+
+}
+
+li{
+
+    margin:10px 0;
+
+}
+
+p{
+
+    line-height:28px;
+
+}
+
+hr{
+
+    margin:25px 0;
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+label{
+
+    display:block;
+    margin-top:15px;
+
+}
+
+progress{
+
+    width:100%;
+    height:18px;
+
+}
+
+.intereses{
+
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+    margin-top:20px;
+
+}
+
+.intereses i{
+
+    font-size:40px;
+    color:#1565c0;
+    margin-bottom:10px;
+
+}
+
+i{
+
+    margin-right:8px;
+
+}
